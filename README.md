@@ -34,3 +34,7 @@ Your answers stay in your chat. Share only what you are comfortable writing down
 ---
 
 Made by Cristobal Gonzalez ([cgonzaldi](https://me.cristobal-lab.net)), Product Lead for AI, Data & Automation.
+
+## Licence
+
+MIT. Free to use, copy, adapt and share. See [LICENSE](LICENSE).
